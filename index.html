@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="left">
+            <h1>BMI Calculator</h1>
+            <p>Age: <input type="number" id="ageInput"></p>
+            <p>Height (m): <input type="number" id="heightInput"></p>
+            <p>Weight (kg): <input type="number" id="weightInput"></p>
+            <button onclick="calculateBMI()">Calculate BMI</button>
+            <p id="result"></p>
+        </div>
+        <div class="right">
+            <h6>converter</h6>
+            <p>cm to m: <input type="number" id="cmInput" oninput="convertCMToM()"></p>
+            <p id="cmResult"></p>
+            <p>inch to m: <input type="number" id="inchInput" oninput="convertInchToM()"></p>
+            <p id="inchResult"></p>
+        </div>
+
+    </div>
+    <div class="rules">
+        <p>
+            <b>Underweight:</b> BMI < 18.5 <br>
+                <b>Normal weight:</b> BMI 18.5 - 24.9 <br>
+                <b>Overweight:</b> BMI 25 - 29.9 <br>
+                <b>Obesity:</b> BMI ≥ 30
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
